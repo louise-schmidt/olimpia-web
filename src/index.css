@@ -2,39 +2,53 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
+/* Professional Business Landing Page Design System */
 
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --foreground: 225 15% 15%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 225 15% 15%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 225 15% 15%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    --primary: 245 75% 52%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 245 100% 65%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 225 15% 15%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 225 15% 55%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: 245 75% 97%;
+    --accent-foreground: 245 75% 25%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 245 75% 52%;
+
+    /* Hero Section */
+    --hero-bg: 245 20% 3%;
+    --hero-foreground: 0 0% 98%;
+    --hero-accent: 245 75% 52%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(245 75% 52%), hsl(245 100% 65%));
+    --gradient-hero: linear-gradient(135deg, hsl(245 20% 3%), hsl(245 30% 8%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(210 40% 98%));
+
+    /* Shadows */
+    --shadow-elegant: 0 10px 30px -10px hsl(245 75% 52% / 0.2);
+    --shadow-card: 0 4px 20px -4px hsl(225 15% 15% / 0.1);
+    --shadow-hero: 0 25px 50px -12px hsl(245 75% 52% / 0.4);
 
     --radius: 0.5rem;
 
