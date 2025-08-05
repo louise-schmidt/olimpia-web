@@ -27,18 +27,6 @@ const Footer = () => {
       { label: "Mobile Apps", href: "#mobile" },
       { label: "AI Solutions", href: "#ai" },
       { label: "Consulting", href: "#consulting" }
-    ],
-    resources: [
-      { label: "Articles", href: "#articles" },
-      { label: "Case Studies", href: "#cases" },
-      { label: "Documentation", href: "#docs" },
-      { label: "Support", href: "#support" }
-    ],
-    legal: [
-      { label: "Privacy Policy", href: "#privacy" },
-      { label: "Terms of Service", href: "#terms" },
-      { label: "Cookie Policy", href: "#cookies" },
-      { label: "Sitemap", href: "#sitemap" }
     ]
   };
 
@@ -48,35 +36,10 @@ const Footer = () => {
 
   return (
     <footer className="bg-hero-bg text-hero-foreground">
-      {/* Newsletter Section */}
-      <div className="border-b border-hero-foreground/10">
-        <div className="container mx-auto px-4 py-16">
-          <div className="max-w-4xl mx-auto text-center">
-            <h3 className="text-3xl font-bold mb-4">
-              Stay Updated with Our Latest Insights
-            </h3>
-            <p className="text-hero-foreground/80 mb-8 text-lg">
-              Subscribe to our newsletter and get the latest industry trends, 
-              tech insights, and company updates delivered to your inbox.
-            </p>
-            
-            <div className="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
-              <Input 
-                type="email" 
-                placeholder="Enter your email address"
-                className="bg-hero-foreground/10 border-hero-foreground/20 text-hero-foreground placeholder:text-hero-foreground/60"
-              />
-              <Button variant="secondary" className="whitespace-nowrap">
-                Subscribe
-              </Button>
-            </div>
-          </div>
-        </div>
-      </div>
-
+      
       {/* Main Footer Content */}
       <div className="container mx-auto px-4 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
           {/* Company Info */}
           <div className="lg:col-span-2">
             <div className="text-2xl font-bold text-primary-glow mb-4">
@@ -136,37 +99,6 @@ const Footer = () => {
             </ul>
           </div>
 
-          <div>
-            <h4 className="font-semibold text-hero-foreground mb-4">Resources</h4>
-            <ul className="space-y-2">
-              {footerLinks.resources.map((link, index) => (
-                <li key={index}>
-                  <a 
-                    href={link.href}
-                    className="text-hero-foreground/80 hover:text-primary-glow transition-colors text-sm"
-                  >
-                    {link.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="font-semibold text-hero-foreground mb-4">Legal</h4>
-            <ul className="space-y-2">
-              {footerLinks.legal.map((link, index) => (
-                <li key={index}>
-                  <a 
-                    href={link.href}
-                    className="text-hero-foreground/80 hover:text-primary-glow transition-colors text-sm"
-                  >
-                    {link.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
         </div>
       </div>
 

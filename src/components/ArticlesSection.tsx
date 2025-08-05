@@ -72,12 +72,13 @@ const ArticlesSection = () => {
   ];
 
   const formatDate = (dateString: string) => {
-    const options: Intl.DateTimeFormatOptions = { 
-      year: 'numeric', 
-      month: 'long', 
-      day: 'numeric' 
+    const options: Intl.DateTimeFormatOptions = {
+      day:   "2-digit",
+      month: "long",
+      year:  "numeric",
     };
-    return new Date(dateString).toLocaleDateString(undefined, options);
+    // 'es-ES' gives you "12 de enero de 2024"
+    return new Date(dateString).toLocaleDateString("es-ES", options);
   };
 
   const featuredArticle = articles.find(article => article.featured);
@@ -90,13 +91,9 @@ const ArticlesSection = () => {
           <div className="flex items-center justify-center mb-4">
             <BookOpen className="h-8 w-8 text-primary mr-3" />
             <h2 className="text-4xl md:text-5xl font-bold text-foreground">
-              Articles & Insights
+              Artículos
             </h2>
           </div>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Deep dives into technology trends, best practices, and industry insights 
-            from our team of experts and thought leaders.
-          </p>
         </div>
 
         {/* Featured Article */}

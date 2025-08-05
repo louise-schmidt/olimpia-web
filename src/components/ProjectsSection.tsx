@@ -65,7 +65,7 @@ const ProjectsSection = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-            Our Featured Projects
+            Nuestros Proyectos
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Explore our portfolio of innovative solutions that have helped businesses 

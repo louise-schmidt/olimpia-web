@@ -25,22 +25,6 @@ const HeroSection = () => {
             builds innovative solutions, and drives business growth through cutting-edge technology.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16 animate-fade-in">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-3 text-lg">
-              Start Your Project
-              <ArrowRight className="ml-2 h-5 w-5" />
-            </Button>
-            
-            <Button 
-              variant="outline" 
-              size="lg" 
-              className="border-hero-foreground/20 text-hero-foreground hover:bg-hero-foreground/10 px-8 py-3 text-lg"
-            >
-              <Play className="mr-2 h-5 w-5" />
-              Watch Our Story
-            </Button>
-          </div>
-
           {/* Stats */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-16 animate-fade-in">
             <div className="text-center">

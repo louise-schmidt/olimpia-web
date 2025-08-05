@@ -1,96 +1,157 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { Users, Target, Award, Zap } from "lucide-react";
 
-const AboutSection = () => {
-  const features = [
-    {
-      icon: Users,
-      title: "Expert Team",
-      description: "Our diverse team of specialists brings together decades of experience in design, development, and strategy."
-    },
-    {
-      icon: Target,
-      title: "Client-Focused",
-      description: "We put our clients at the center of everything we do, ensuring solutions that truly meet their needs."
-    },
-    {
-      icon: Award,
-      title: "Award Winning",
-      description: "Recognition from industry leaders for our innovative approaches and exceptional project deliveries."
-    },
-    {
-      icon: Zap,
-      title: "Fast Delivery",
-      description: "Efficient processes and cutting-edge tools enable us to deliver high-quality results on time."
-    }
-  ];
+const teamMembers = [
+  {
+    name: "Sebastián Ferrada",
+    institution: "IDiA, Universidad de Chile",
+    degree: "Doctor en Ciencias",
+    role: "Post-Doc en Linköping University, Sweden",
+    image: "/images/team/alice.jpg",
+    url: "https://sferrada.com/"
+  },
+  {
+    name: "Denis Sauré",
+    institution: "DII, Universidad de Chile",
+    degree: "Doctor en Investigación de Operaciones",
+    role: "Experto en fixtures de torneos profesionales",
+    image: "/images/team/bob.jpg",
+    url: "https://www.dii.uchile.cl/~dsaure/"
+  },
+  {
+    name: "Javier Bustos",
+    institution: "DCC, Universidad de Chile",
+    degree: "Doctor en Ciencias",
+    role: "Entrenador de fúbol femenino",
+    image: "/images/team/clara.jpg",
+    url: "https://madestro.github.io/"
+  },
+  {
+    name: "Cristian Lillo",
+    institution: "DCC, Universidad de Chile",
+    degree: "Estudiante Magíster en Ciencias",
+    role: "Ingeniero en Computación",
+    image: "/images/team/david.jpg",
+    url: "https://www.linkedin.com/in/cristian-lillo-31ba091b8/"
+  },
+  {
+    name: "Louise Schmidt",
+    institution: "DCC, Universidad de Chile",
+    degree: "Asistente de Investigación",
+    role: "Seleccionada Universitaria Basketball",
+    image: "/images/team/eva.jpg",
+    url: "https://www.linkedin.com/in/louise-schmidt-aguayo-19446b20a/"
+  },
+  {
+    name: "José Vera",
+    institution: "DCC, Universidad de Chile",
+    degree: "Estudiante Ingeniería en Computación",
+    role: "Analista voleibol universitario",
+    image: "/images/team/frank.jpg",
+    url: "https://www.linkedin.com/in/jose-vera-n/"
+  },
+];
 
-  return (
-    <section id="about" className="py-20 bg-background">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-            About Our Company
-          </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Founded with a vision to bridge the gap between innovative technology and business success, 
-            we've been helping companies transform their digital presence for over 8 years.
-          </p>
-        </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
-          <div className="animate-slide-in">
-            <h3 className="text-3xl font-bold text-foreground mb-6">
-              Driving Innovation Since 2016
-            </h3>
-            <p className="text-lg text-muted-foreground mb-6">
-              We started as a small team of passionate developers and designers with a simple mission: 
-              to create digital solutions that not only look amazing but also drive real business results.
-            </p>
-            <p className="text-lg text-muted-foreground mb-6">
-              Today, we're proud to be a trusted partner for businesses ranging from innovative startups 
-              to Fortune 500 companies, helping them navigate the digital landscape with confidence.
-            </p>
-            <div className="grid grid-cols-2 gap-4 mt-8">
-              <div className="text-center p-4 bg-accent rounded-lg">
-                <div className="text-2xl font-bold text-primary mb-1">500M+</div>
-                <div className="text-sm text-muted-foreground">Users Reached</div>
-              </div>
-              <div className="text-center p-4 bg-accent rounded-lg">
-                <div className="text-2xl font-bold text-primary mb-1">99.9%</div>
-                <div className="text-sm text-muted-foreground">Uptime</div>
-              </div>
-            </div>
-          </div>
-          
-          <div className="relative">
-            <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-primary-glow/20 rounded-2xl blur-xl"></div>
-            <div className="relative bg-card p-8 rounded-2xl shadow-lg">
-              <h4 className="text-2xl font-bold text-foreground mb-4">Our Mission</h4>
-              <p className="text-muted-foreground">
-                To empower businesses with innovative digital solutions that drive growth, 
-                enhance user experiences, and create lasting value in an ever-evolving digital world.
-              </p>
-            </div>
-          </div>
-        </div>
+const alumniMembers = [
+  {
+    name:        "Paula Ovalle",
+    institution: "DCC, Universidad de Chile",
+    degree:      "Ingeniería en Computación",
+    role:        "Seleccionada universitaria handball",
+    image:       "/images/team/cristian.jpg",
+    url:         "https://www.linkedin.com/in/paula-ovalle-65527920b/",
+  }
+];
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {features.map((feature, index) => (
-            <Card key={index} className="border-border hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
-              <CardContent className="p-6 text-center">
-                <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <feature.icon className="h-8 w-8 text-primary" />
-                </div>
-                <h4 className="text-xl font-semibold text-foreground mb-3">{feature.title}</h4>
-                <p className="text-muted-foreground">{feature.description}</p>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
+const AboutSection = () => (
+  <section id="about" className="py-20 bg-background">
+    <div className="container mx-auto px-4">
+      {/* Header */}
+      <div className="text-center mb-16">
+        <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
+          Quienes Somos
+        </h2>
+        <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+          Founded with a vision to bridge the gap…
+        </p>
       </div>
-    </section>
-  );
-};
+
+      {/* Current Team */}
+      <h3 className="text-2xl font-semibold text-foreground mb-6 text-center">
+        Equipo Actual
+      </h3>
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {teamMembers.map((member) => (
+          <Card
+            key={member.name}
+            className="border-border hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
+          >
+            <CardContent className="p-6 text-center">
+              <img
+                src={member.image}
+                alt={member.name}
+                className="w-24 h-24 rounded-full mx-auto mb-4 object-cover"
+              />
+
+              <h4 className="text-xl font-semibold mb-1">
+                <a
+                  href={member.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-primary transition-colors"
+                >
+                  {member.name}
+                </a>
+              </h4>
+              <p className="text-sm font-medium text-primary mb-2">
+                {member.degree}, {member.institution}
+              </p>
+              <p className="text-muted-foreground">{member.role}</p>
+            </CardContent>
+          </Card>
+        ))}
+      </div>
+
+
+      {/* Alumni */}
+      <h3 className="text-2xl font-semibold text-foreground mt-16 mb-6 text-center">
+        Alumni
+      </h3>
+      <div className="flex flex-wrap justify-center gap-6">
+        {alumniMembers.map((member) => (
+          <Card
+            key={member.name}
+            className="w-80 border-border hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
+          >
+            <CardContent className="p-6 text-center">
+              <img
+                src={member.image}
+                alt={member.name}
+                className="w-24 h-24 rounded-full mx-auto mb-4 object-cover"
+              />
+
+              <h4 className="text-xl font-semibold mb-1">
+                <a
+                  href={member.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-primary transition-colors"
+                >
+                  {member.name}
+                </a>
+              </h4>
+
+              <p className="text-sm font-medium text-primary mb-2">
+                {member.degree}, {member.institution}
+              </p>
+              <p className="text-muted-foreground">{member.role}</p>
+            </CardContent>
+          </Card>
+        ))}
+      </div>
+
+    </div>
+  </section>
+);
 
 export default AboutSection;

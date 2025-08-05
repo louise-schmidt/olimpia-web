@@ -39,25 +39,17 @@ const NewsSection = () => {
       category: "Sustainability",
       image: "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=600&h=400&fit=crop&crop=center",
       featured: false
-    },
-    {
-      title: "Team Growth and New Hires",
-      excerpt: "Welcoming 50+ new talented professionals to our growing team across development, design, and strategic consulting divisions.",
-      date: "2023-12-20",
-      readTime: "2 min read",
-      category: "Team",
-      image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=600&h=400&fit=crop&crop=center",
-      featured: false
     }
   ];
 
   const formatDate = (dateString: string) => {
-    const options: Intl.DateTimeFormatOptions = { 
-      year: 'numeric', 
-      month: 'long', 
-      day: 'numeric' 
+    const options: Intl.DateTimeFormatOptions = {
+      day:   "2-digit",
+      month: "long",
+      year:  "numeric",
     };
-    return new Date(dateString).toLocaleDateString(undefined, options);
+    // 'es-ES' gives you "12 de enero de 2024"
+    return new Date(dateString).toLocaleDateString("es-ES", options);
   };
 
   const featuredNews = news.find(item => item.featured);
@@ -68,7 +60,7 @@ const NewsSection = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-            Latest News & Updates
+            Noticias y Presentaciones
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Stay updated with the latest developments, announcements, and milestones 
@@ -130,7 +122,9 @@ const NewsSection = () => {
 
         {/* Regular News Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
-          {regularNews.map((item, index) => (
+          {regularNews
+          .slice(0,3)
+          .map((item, index) => (
             <Card key={index} className="overflow-hidden border-border hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
               <div className="relative">
                 <img 

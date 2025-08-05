@@ -1,17 +1,15 @@
 import { useState } from "react";
-import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const menuItems = [
-    { label: "About Us", href: "#about" },
-    { label: "Projects", href: "#projects" },
-    { label: "Our Clients", href: "#clients" },
-    { label: "News", href: "#news" },
-    { label: "Articles", href: "#articles" },
-    { label: "Contact", href: "#contact" },
+    { label: "Quienes somos", href: "#about" },
+    { label: "Proyectos", href: "#projects" },
+    { label: "Noticias", href: "#news" },
+    { label: "Artículos", href: "#articles" },
+    { label: "Contacto", href: "#contact" },
   ];
 
   return (
@@ -19,11 +17,11 @@ const Header = () => {
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           <div className="text-2xl font-bold text-primary">
-            YourCompany
+            OlimpIA
           </div>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex space-x-8">
+          <nav className="hidden md:flex space-x-8 absolute left-1/2 transform -translate-x-1/2">
             {menuItems.map((item) => (
               <a
                 key={item.label}
@@ -34,11 +32,6 @@ const Header = () => {
               </a>
             ))}
           </nav>
-
-          <div className="hidden md:flex space-x-4">
-            <Button variant="outline">Get Quote</Button>
-            <Button>Contact Us</Button>
-          </div>
 
           {/* Mobile Menu Button */}
           <button
@@ -63,10 +56,6 @@ const Header = () => {
                   {item.label}
                 </a>
               ))}
-              <div className="flex flex-col space-y-2 pt-4">
-                <Button variant="outline">Get Quote</Button>
-                <Button>Contact Us</Button>
-              </div>
             </div>
           </nav>
         )}
