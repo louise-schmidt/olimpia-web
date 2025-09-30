@@ -1,73 +1,49 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Calendar, Clock, User, ArrowRight, BookOpen } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const ArticlesSection = () => {
   const articles = [
     {
-      title: "The Future of AI in Web Development: Trends and Predictions for 2024",
-      excerpt: "Exploring how artificial intelligence is revolutionizing web development practices and what developers need to know about upcoming AI-powered tools and frameworks.",
-      content: "Artificial intelligence is transforming the landscape of web development at an unprecedented pace. From automated code generation to intelligent testing frameworks, AI is becoming an indispensable tool for modern developers...",
-      author: "Alex Thompson",
-      authorImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=center",
-      date: "2024-01-12",
-      readTime: "8 min read",
-      category: "Technology",
+      title: "Revisiting PlayeRank",
+      excerpt: "In this article we revise the football's performance score called PlayeRank, designed and evaluated by Pappalardo et al. in 2019. First, we analyze the weights extracted from the Linear Support Vector Machine (SVM) that solves the classification problem of ''which set of events has a higher impact on the chances of winning a match''. Here, we notice that the previously published results...",
+      author: "Louise Schmidt, Cristian Lillo, Javier Bustos",
+      date: "2024-10-26",
       image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&h=400&fit=crop&crop=center",
       featured: true,
-      tags: ["AI", "Web Development", "Future Tech"]
+      tags: ["Football Analysis", "Rankings", "Data Science"],
+      url: "https://arxiv.org/abs/2410.20038"
     },
     {
-      title: "Building Scalable Microservices: Best Practices and Common Pitfalls",
+      title: "No se si hay más",
       excerpt: "A comprehensive guide to designing and implementing microservices architecture that can scale with your business needs while avoiding common mistakes.",
-      content: "Microservices architecture has become the gold standard for building scalable applications, but implementing it correctly requires careful planning and adherence to best practices...",
-      author: "Sarah Chen",
-      authorImage: "https://images.unsplash.com/photo-1494790108755-2616b612b2e5?w=100&h=100&fit=crop&crop=center",
-      date: "2024-01-08",
-      readTime: "12 min read",
-      category: "Architecture",
+      author: "No Se Quién",
+      date: "08-01-2025",
       image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&h=400&fit=crop&crop=center",
       featured: false,
-      tags: ["Microservices", "Architecture", "Scalability"]
+      tags: ["Tag1", "Tag2", "Tag3"],
+      url: "/articles/future-of-ai-web-dev"
     },
     {
-      title: "User Experience Design in the Age of Mobile-First",
+      title: "Otro por escribir...",
       excerpt: "Understanding how mobile-first design principles are shaping user experiences and the tools designers need to create compelling mobile interfaces.",
-      content: "With mobile devices accounting for over 60% of web traffic, designing for mobile-first has become not just a best practice, but a necessity for creating successful digital products...",
-      author: "Michael Rodriguez",
-      authorImage: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=center",
-      date: "2024-01-05",
-      readTime: "6 min read",
-      category: "Design",
+      author: "Autor Diferente",
+      date: "22-07-2023",
       image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=400&fit=crop&crop=center",
       featured: false,
-      tags: ["UX Design", "Mobile", "User Interface"]
+      tags: ["Deporte ", "Ciencia", "Tecnología"],
+      url: "/articles/future-of-ai-web-dev"
     },
     {
-      title: "Cybersecurity in the Cloud: Protecting Your Digital Assets",
+      title: "Por escribir...",
       excerpt: "Essential strategies and tools for maintaining robust security in cloud-based applications and protecting sensitive data from emerging threats.",
-      content: "As organizations continue to migrate to cloud infrastructure, understanding and implementing proper security measures becomes critical for protecting sensitive data and maintaining user trust...",
-      author: "Emily Johnson",
-      authorImage: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=100&h=100&fit=crop&crop=center",
-      date: "2024-01-02",
-      readTime: "10 min read",
-      category: "Security",
+      author: "Alguien Más",
+      date: "02-11-2024",
       image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&h=400&fit=crop&crop=center",
       featured: false,
-      tags: ["Cybersecurity", "Cloud", "Data Protection"]
-    },
-    {
-      title: "The Rise of Serverless Architecture: Benefits and Implementation",
-      excerpt: "Discovering how serverless computing is changing application development and deployment, with practical examples and implementation strategies.",
-      content: "Serverless architecture represents a paradigm shift in how we think about application deployment and scaling, offering unprecedented flexibility and cost-effectiveness...",
-      author: "David Kim",
-      authorImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=center",
-      date: "2023-12-28",
-      readTime: "7 min read",
-      category: "Cloud Computing",
-      image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&h=400&fit=crop&crop=center",
-      featured: false,
-      tags: ["Serverless", "Cloud Computing", "Architecture"]
+      tags: ["Algo", "Otro", "Data"],
+      url: "/articles/future-of-ai-web-dev"
     }
   ];
 
@@ -89,9 +65,8 @@ const ArticlesSection = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <div className="flex items-center justify-center mb-4">
-            <BookOpen className="h-8 w-8 text-primary mr-3" />
             <h2 className="text-4xl md:text-5xl font-bold text-foreground">
-              Artículos
+              Artículos 🔎
             </h2>
           </div>
         </div>
@@ -107,28 +82,17 @@ const ArticlesSection = () => {
                     alt={featuredArticle.title}
                     className="w-full h-full object-cover min-h-[400px]"
                   />
-                  <div className="absolute top-4 left-4">
-                    <span className="bg-primary text-primary-foreground px-3 py-1 rounded-full text-sm font-medium">
-                      Featured Article
-                    </span>
-                  </div>
                 </div>
                 
                 <CardContent className="lg:col-span-2 p-8 flex flex-col justify-center">
-                  <div className="mb-4">
-                    <span className="text-primary text-sm font-medium bg-primary/10 px-2 py-1 rounded">
-                      {featuredArticle.category}
-                    </span>
-                  </div>
-                  
                   <h3 className="text-3xl font-bold text-foreground mb-4">
-                    {featuredArticle.title}
+                    <Link to={featuredArticle.url} className="hover:text-primary transition-colors">
+                      {featuredArticle.title}
+                    </Link>
                   </h3>
-                  
                   <p className="text-muted-foreground text-lg mb-6 leading-relaxed">
                     {featuredArticle.excerpt}
                   </p>
-
                   <div className="flex flex-wrap gap-2 mb-6">
                     {featuredArticle.tags.map((tag, index) => (
                       <span 
@@ -138,31 +102,18 @@ const ArticlesSection = () => {
                         #{tag}
                       </span>
                     ))}
-                  </div>
+                  </div>  
                   
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center">
-                      <img 
-                        src={featuredArticle.authorImage} 
-                        alt={featuredArticle.author}
-                        className="w-10 h-10 rounded-full mr-3 object-cover"
-                      />
-                      <div>
-                        <div className="text-sm font-medium text-foreground">{featuredArticle.author}</div>
-                        <div className="flex items-center text-xs text-muted-foreground">
-                          <Calendar className="h-3 w-3 mr-1" />
-                          <span>{formatDate(featuredArticle.date)}</span>
-                          <Clock className="h-3 w-3 ml-3 mr-1" />
-                          <span>{featuredArticle.readTime}</span>
-                        </div>
-                      </div>
+                  <div>
+                    <div className="text-sm font-medium text-foreground">
+                      {featuredArticle.author}
                     </div>
-                    
-                    <Button>
-                      Read Article
-                      <ArrowRight className="ml-2 h-4 w-4" />
-                    </Button>
+                    <div className="flex items-center text-xs text-muted-foreground">
+                      <Calendar className="h-3 w-3 mr-1" />
+                      <span>{formatDate(featuredArticle.date)}</span>
+                    </div>
                   </div>
+
                 </CardContent>
               </div>
             </Card>
@@ -179,18 +130,15 @@ const ArticlesSection = () => {
                   alt={article.title}
                   className="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105"
                 />
-                <div className="absolute top-3 left-3">
-                  <span className="bg-background/90 text-foreground px-2 py-1 rounded text-xs font-medium">
-                    {article.category}
-                  </span>
-                </div>
               </div>
               
               <CardContent className="p-6">
                 <h3 className="text-lg font-bold text-foreground mb-3 line-clamp-2 leading-tight">
-                  {article.title}
+                  <Link to={article.url} className="hover:text-primary transition-colors">
+                    {article.title}
+                  </Link>
                 </h3>
-                
+
                 <p className="text-muted-foreground text-sm mb-4 line-clamp-3">
                   {article.excerpt}
                 </p>
@@ -206,30 +154,14 @@ const ArticlesSection = () => {
                   ))}
                 </div>
                 
-                <div className="flex items-center mb-4">
-                  <img 
-                    src={article.authorImage} 
-                    alt={article.author}
-                    className="w-8 h-8 rounded-full mr-2 object-cover"
-                  />
-                  <div>
-                    <div className="text-xs font-medium text-foreground">{article.author}</div>
-                    <div className="flex items-center text-xs text-muted-foreground">
-                      <Calendar className="h-3 w-3 mr-1" />
-                      <span>{formatDate(article.date)}</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="flex items-center justify-between">
+                <div className="mb-4">
+                  <div className="text-xs font-medium text-foreground">{article.author}</div>
                   <div className="flex items-center text-xs text-muted-foreground">
-                    <Clock className="h-3 w-3 mr-1" />
-                    <span>{article.readTime}</span>
+                    <Calendar className="h-3 w-3 mr-1" />
+                    <span>{formatDate(article.date)}</span>
                   </div>
-                  <Button size="sm" variant="ghost">
-                    Read More
-                  </Button>
                 </div>
+                
               </CardContent>
             </Card>
           ))}
@@ -237,7 +169,7 @@ const ArticlesSection = () => {
 
         <div className="text-center">
           <Button size="lg" variant="outline">
-            View All Articles
+            Ver todos los artículos
           </Button>
         </div>
       </div>

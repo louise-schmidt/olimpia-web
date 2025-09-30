@@ -13,37 +13,24 @@ const HeroSection = () => {
 
       <div className="container mx-auto px-4 py-32 relative z-10">
         <div className="text-center max-w-5xl mx-auto">
-          <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-fade-in">
-            Transforming Ideas Into
-            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-primary-glow to-primary">
-              Digital Excellence
-            </span>
-          </h1>
-          
+
+          <div className="mb-8 animate-fade-in space-y-2">
+            <h1 className="text-5xl md:text-7xl font-bold">
+              OlimpIA
+            </h1>
+
+            <h2 className="text-4xl md:text-6xl font-bold leading-[1.15] pb-1">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-glow to-primary">
+                Inteligencia Artificial y Deportes
+              </span>
+            </h2>
+          </div>
+
           <p className="text-xl md:text-2xl text-hero-foreground/80 mb-8 max-w-3xl mx-auto animate-fade-in">
-            We're a forward-thinking digital agency that crafts exceptional experiences, 
-            builds innovative solutions, and drives business growth through cutting-edge technology.
+            Centro de investigación y desarrollo de la Universidad de Chile perteneciente al Instituto de Sistemas Complejos de Ingeniería
           </p>
 
-          {/* Stats */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-16 animate-fade-in">
-            <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-primary-glow mb-2">500+</div>
-              <div className="text-hero-foreground/70">Projects Completed</div>
-            </div>
-            <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-primary-glow mb-2">150+</div>
-              <div className="text-hero-foreground/70">Happy Clients</div>
-            </div>
-            <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-primary-glow mb-2">8+</div>
-              <div className="text-hero-foreground/70">Years Experience</div>
-            </div>
-            <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-primary-glow mb-2">24/7</div>
-              <div className="text-hero-foreground/70">Support</div>
-            </div>
-          </div>
+          
         </div>
       </div>
     </section>

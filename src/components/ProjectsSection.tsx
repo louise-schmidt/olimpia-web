@@ -65,12 +65,8 @@ const ProjectsSection = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-            Nuestros Proyectos
+            Proyectos 🧩
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Explore our portfolio of innovative solutions that have helped businesses 
-            achieve their digital transformation goals and drive meaningful results.
-          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -123,7 +119,7 @@ const ProjectsSection = () => {
 
         <div className="text-center mt-12">
           <Button size="lg" variant="outline">
-            View All Projects
+            Ver todos los proyectos
           </Button>
         </div>
       </div>

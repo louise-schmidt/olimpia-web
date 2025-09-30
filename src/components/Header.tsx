@@ -5,7 +5,7 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const menuItems = [
-    { label: "Quienes somos", href: "#about" },
+    { label: "Nuestro Equipo", href: "#about" },
     { label: "Proyectos", href: "#projects" },
     { label: "Noticias", href: "#news" },
     { label: "Artículos", href: "#articles" },

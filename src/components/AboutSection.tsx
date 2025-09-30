@@ -13,7 +13,7 @@ const teamMembers = [
     name: "Denis Sauré",
     institution: "DII, Universidad de Chile",
     degree: "Doctor en Investigación de Operaciones",
-    role: "Experto en fixtures de torneos profesionales",
+    role: "Experto en Fixtures de Torneos Profesionales",
     image: "/images/team/bob.jpg",
     url: "https://www.dii.uchile.cl/~dsaure/"
   },
@@ -21,7 +21,7 @@ const teamMembers = [
     name: "Javier Bustos",
     institution: "DCC, Universidad de Chile",
     degree: "Doctor en Ciencias",
-    role: "Entrenador de fúbol femenino",
+    role: "Entrenador de Fúbol Femenino",
     image: "/images/team/clara.jpg",
     url: "https://madestro.github.io/"
   },
@@ -45,21 +45,20 @@ const teamMembers = [
     name: "José Vera",
     institution: "DCC, Universidad de Chile",
     degree: "Estudiante Ingeniería en Computación",
-    role: "Analista voleibol universitario",
+    role: "Analista Voleibol Universitario",
     image: "/images/team/frank.jpg",
     url: "https://www.linkedin.com/in/jose-vera-n/"
   },
 ];
 
-
 const alumniMembers = [
   {
-    name:        "Paula Ovalle",
+    name: "Paula Ovalle",
     institution: "DCC, Universidad de Chile",
-    degree:      "Ingeniería en Computación",
-    role:        "Seleccionada universitaria handball",
-    image:       "/images/team/cristian.jpg",
-    url:         "https://www.linkedin.com/in/paula-ovalle-65527920b/",
+    degree: "Ingeniera en Computación",
+    role: "Seleccionada Universitaria Handball",
+    image: "/images/team/cristian.jpg",
+    url: "https://www.linkedin.com/in/paula-ovalle-65527920b/",
   }
 ];
 
@@ -69,18 +68,12 @@ const AboutSection = () => (
       {/* Header */}
       <div className="text-center mb-16">
         <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-          Quienes Somos
+          Nuestro Equipo 🤖 
         </h2>
-        <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-          Founded with a vision to bridge the gap…
-        </p>
       </div>
 
-      {/* Current Team */}
-      <h3 className="text-2xl font-semibold text-foreground mb-6 text-center">
-        Equipo Actual
-      </h3>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {/* Team Members */}
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
         {teamMembers.map((member) => (
           <Card
             key={member.name}
@@ -103,15 +96,14 @@ const AboutSection = () => (
                   {member.name}
                 </a>
               </h4>
-              <p className="text-sm font-medium text-primary mb-2">
-                {member.degree}, {member.institution}
-              </p>
+
+              <p className="text-sm font-medium text-primary mb-1">{member.degree}</p>
+              <p className="text-sm text-muted-foreground mb-1">{member.institution}</p>
               <p className="text-muted-foreground">{member.role}</p>
             </CardContent>
           </Card>
         ))}
       </div>
-
 
       {/* Alumni */}
       <h3 className="text-2xl font-semibold text-foreground mt-16 mb-6 text-center">
@@ -141,15 +133,22 @@ const AboutSection = () => (
                 </a>
               </h4>
 
-              <p className="text-sm font-medium text-primary mb-2">
-                {member.degree}, {member.institution}
+              {/* Degree */}
+              <p className="text-sm font-medium text-primary mb-1">
+                {member.degree}
               </p>
+
+              {/* Institution */}
+              <p className="text-sm text-muted-foreground mb-1">
+                {member.institution}
+              </p>
+
+              {/* Role */}
               <p className="text-muted-foreground">{member.role}</p>
             </CardContent>
           </Card>
         ))}
       </div>
-
     </div>
   </section>
 );

@@ -8,8 +8,6 @@ const NewsSection = () => {
       title: "Company Expands to European Markets",
       excerpt: "We're excited to announce our expansion into the European market with new offices in London and Berlin, bringing our innovative solutions closer to European clients.",
       date: "2024-01-15",
-      readTime: "3 min read",
-      category: "Company News",
       image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=400&fit=crop&crop=center",
       featured: true
     },
@@ -17,8 +15,6 @@ const NewsSection = () => {
       title: "New Partnership with Tech Giants",
       excerpt: "Strategic partnership announced with leading technology companies to enhance our AI and machine learning capabilities.",
       date: "2024-01-10",
-      readTime: "2 min read",
-      category: "Partnerships",
       image: "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=600&h=400&fit=crop&crop=center",
       featured: false
     },
@@ -26,8 +22,6 @@ const NewsSection = () => {
       title: "Award for Innovation Excellence",
       excerpt: "Recognized as 'Innovation Company of the Year' by the Digital Excellence Awards for our groundbreaking work in AI solutions.",
       date: "2024-01-05",
-      readTime: "4 min read",
-      category: "Awards",
       image: "https://images.unsplash.com/photo-1569904005-b04c92b8a0dd?w=600&h=400&fit=crop&crop=center",
       featured: false
     },
@@ -35,8 +29,6 @@ const NewsSection = () => {
       title: "Sustainability Initiative Launch",
       excerpt: "Launching our comprehensive sustainability program aimed at achieving carbon neutrality by 2025 through innovative green technologies.",
       date: "2023-12-28",
-      readTime: "5 min read",
-      category: "Sustainability",
       image: "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=600&h=400&fit=crop&crop=center",
       featured: false
     }
@@ -60,12 +52,8 @@ const NewsSection = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-            Noticias y Presentaciones
+            Noticias 🗞️
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Stay updated with the latest developments, announcements, and milestones 
-            from our company and the industry.
-          </p>
         </div>
 
         {/* Featured News */}
@@ -79,19 +67,9 @@ const NewsSection = () => {
                     alt={featuredNews.title}
                     className="w-full h-full object-cover min-h-[300px]"
                   />
-                  <div className="absolute top-4 left-4">
-                    <span className="bg-primary text-primary-foreground px-3 py-1 rounded-full text-sm font-medium">
-                      Featured
-                    </span>
-                  </div>
                 </div>
                 
                 <CardContent className="p-8 flex flex-col justify-center">
-                  <div className="mb-4">
-                    <span className="text-primary text-sm font-medium bg-primary/10 px-2 py-1 rounded">
-                      {featuredNews.category}
-                    </span>
-                  </div>
                   
                   <h3 className="text-3xl font-bold text-foreground mb-4">
                     {featuredNews.title}
@@ -105,14 +83,7 @@ const NewsSection = () => {
                     <div className="flex items-center text-sm text-muted-foreground">
                       <Calendar className="h-4 w-4 mr-2" />
                       <span>{formatDate(featuredNews.date)}</span>
-                      <Clock className="h-4 w-4 ml-4 mr-2" />
-                      <span>{featuredNews.readTime}</span>
                     </div>
-                    
-                    <Button variant="outline">
-                      Read More
-                      <ArrowRight className="ml-2 h-4 w-4" />
-                    </Button>
                   </div>
                 </CardContent>
               </div>
@@ -132,11 +103,6 @@ const NewsSection = () => {
                   alt={item.title}
                   className="w-full h-48 object-cover"
                 />
-                <div className="absolute top-4 left-4">
-                  <span className="bg-background/90 text-foreground px-2 py-1 rounded text-xs font-medium">
-                    {item.category}
-                  </span>
-                </div>
               </div>
               
               <CardContent className="p-6">
@@ -153,10 +119,6 @@ const NewsSection = () => {
                     <Calendar className="h-4 w-4 mr-1" />
                     <span>{formatDate(item.date)}</span>
                   </div>
-                  <div className="flex items-center">
-                    <Clock className="h-4 w-4 mr-1" />
-                    <span>{item.readTime}</span>
-                  </div>
                 </div>
               </CardContent>
             </Card>
@@ -165,7 +127,7 @@ const NewsSection = () => {
 
         <div className="text-center">
           <Button size="lg" variant="outline">
-            View All News
+            Ver todas las noticias
           </Button>
         </div>
       </div>
