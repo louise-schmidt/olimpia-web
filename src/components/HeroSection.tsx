@@ -15,14 +15,15 @@ const HeroSection = () => {
         <div className="text-center max-w-5xl mx-auto">
 
           <div className="mb-8 animate-fade-in space-y-2">
-            <h1 className="text-5xl md:text-7xl font-bold">
+            <h1 className="text-5xl md:text-7xl font-bold mb-3 animate-fade-in
+               drop-shadow-[0_0_12px_hsl(var(--neon)/0.35)]">
               OlimpIA
             </h1>
 
-            <h2 className="text-4xl md:text-6xl font-bold leading-[1.15] pb-1">
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-glow to-primary">
-                Inteligencia Artificial y Deportes
-              </span>
+            <h2 className="text-4xl md:text-6xl font-bold leading-[1.15] pb-1
+                          text-transparent bg-clip-text bg-gradient-to-r
+                          from-primary to-[hsl(var(--neon))]">
+              Inteligencia Artificial y Deportes
             </h2>
           </div>
 

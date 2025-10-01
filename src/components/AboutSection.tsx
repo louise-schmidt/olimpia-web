@@ -83,7 +83,8 @@ const AboutSection = () => (
               <img
                 src={member.image}
                 alt={member.name}
-                className="w-24 h-24 rounded-full mx-auto mb-4 object-cover"
+                className="w-24 h-24 rounded-full mx-auto mb-4 object-cover
+                           ring-2 ring-[hsl(var(--neon))] ring-offset-2 ring-offset-background"
               />
 
               <h4 className="text-xl font-semibold mb-1">
@@ -119,7 +120,8 @@ const AboutSection = () => (
               <img
                 src={member.image}
                 alt={member.name}
-                className="w-24 h-24 rounded-full mx-auto mb-4 object-cover"
+                className="w-24 h-24 rounded-full mx-auto mb-4 object-cover
+                           ring-2 ring-[hsl(var(--neon))] ring-offset-2 ring-offset-background"
               />
 
               <h4 className="text-xl font-semibold mb-1">
@@ -133,17 +135,8 @@ const AboutSection = () => (
                 </a>
               </h4>
 
-              {/* Degree */}
-              <p className="text-sm font-medium text-primary mb-1">
-                {member.degree}
-              </p>
-
-              {/* Institution */}
-              <p className="text-sm text-muted-foreground mb-1">
-                {member.institution}
-              </p>
-
-              {/* Role */}
+              <p className="text-sm font-medium text-primary mb-1">{member.degree}</p>
+              <p className="text-sm text-muted-foreground mb-1">{member.institution}</p>
               <p className="text-muted-foreground">{member.role}</p>
             </CardContent>
           </Card>

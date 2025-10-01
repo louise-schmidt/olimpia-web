@@ -2,118 +2,136 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Professional Business Landing Page Design System */
+/* Professional Green/Teal System + Tennis-Neon Accent */
 
 @layer base {
   :root {
+    /* Base */
     --background: 0 0% 100%;
-    --foreground: 225 15% 15%;
+    --foreground: 222 18% 14%;
 
     --card: 0 0% 100%;
-    --card-foreground: 225 15% 15%;
+    --card-foreground: 222 18% 14%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 225 15% 15%;
+    --popover-foreground: 222 18% 14%;
 
-    --primary: 245 75% 52%;
-    --primary-foreground: 0 0% 98%;
-    --primary-glow: 245 100% 65%;
+    /* Brand (greens that play nicely with neon yellow) */
+    --primary: 156 54% 36%;         /* professional emerald (WCAG-friendly) */
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 156 64% 48%;    /* lighter emerald for gradients/glow */
 
-    --secondary: 210 40% 96%;
-    --secondary-foreground: 225 15% 15%;
+    --secondary: 164 35% 92%;       /* soft mint canvas */
+    --secondary-foreground: 164 25% 22%;
 
-    --muted: 210 40% 96%;
-    --muted-foreground: 225 15% 55%;
+    --muted: 160 14% 96%;           /* neutral w/ a green hint */
+    --muted-foreground: 160 10% 38%;
 
-    --accent: 245 75% 97%;
-    --accent-foreground: 245 75% 25%;
+    --accent: 170 42% 90%;          /* cool mint accent */
+    --accent-foreground: 170 26% 22%;
 
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 0 0% 98%;
+    --destructive: 2 82% 57%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 220 13% 91%;
-    --input: 220 13% 91%;
-    --ring: 245 75% 52%;
+    --border: 160 12% 86%;
+    --input: 160 12% 86%;
+    --ring: var(--primary);
 
-    /* Hero Section */
-    --hero-bg: 245 20% 3%;
+    /* Hero */
+    --hero-bg: 158 26% 10%;         /* deep, elegant green */
     --hero-foreground: 0 0% 98%;
-    --hero-accent: 245 75% 52%;
+    --hero-accent: var(--primary);
+
+    /* Tennis-ball neon accent (shared across app) */
+    --neon: 72 100% 54%;            /* #CCFF00 */
+    --neon-foreground: 0 0% 8%;
 
     /* Gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(245 75% 52%), hsl(245 100% 65%));
-    --gradient-hero: linear-gradient(135deg, hsl(245 20% 3%), hsl(245 30% 8%));
-    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(210 40% 98%));
+    --gradient-primary: linear-gradient(135deg,
+      hsl(var(--primary)),
+      hsl(var(--primary-glow))
+    );
+    --gradient-hero: linear-gradient(135deg,
+      hsl(var(--hero-bg)),
+      hsl(158 26% 14%)
+    );
+    --gradient-card: linear-gradient(145deg,
+      hsl(0 0% 100%),
+      hsl(160 14% 97%)
+    );
 
     /* Shadows */
-    --shadow-elegant: 0 10px 30px -10px hsl(245 75% 52% / 0.2);
-    --shadow-card: 0 4px 20px -4px hsl(225 15% 15% / 0.1);
-    --shadow-hero: 0 25px 50px -12px hsl(245 75% 52% / 0.4);
+    --shadow-elegant: 0 10px 30px -10px hsl(var(--primary) / 0.22);
+    --shadow-card:    0 4px 20px -4px  hsl(222 18% 14% / 0.08);
+    --shadow-hero:    0 25px 50px -12px hsl(var(--primary) / 0.34);
 
     --radius: 0.5rem;
 
+    /* Sidebar */
     --sidebar-background: 0 0% 98%;
-
-    --sidebar-foreground: 240 5.3% 26.1%;
-
-    --sidebar-primary: 240 5.9% 10%;
-
-    --sidebar-primary-foreground: 0 0% 98%;
-
-    --sidebar-accent: 240 4.8% 95.9%;
-
-    --sidebar-accent-foreground: 240 5.9% 10%;
-
-    --sidebar-border: 220 13% 91%;
-
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-foreground: 160 25% 22%;
+    --sidebar-primary: var(--primary);
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 160 18% 94%;
+    --sidebar-accent-foreground: 160 25% 22%;
+    --sidebar-border: 160 12% 86%;
+    --sidebar-ring: var(--primary);
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
+    /* Base (dark) */
+    --background: 160 18% 7%;
+    --foreground: 0 0% 98%;
 
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
+    --card: 160 18% 8%;
+    --card-foreground: 0 0% 98%;
 
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
+    --popover: 160 18% 8%;
+    --popover-foreground: 0 0% 98%;
 
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
+    /* Brand (lifted for dark UI contrast) */
+    --primary: 156 60% 48%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 156 70% 60%;
 
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
+    --secondary: 160 16% 16%;
+    --secondary-foreground: 0 0% 98%;
 
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
+    --muted: 160 14% 14%;
+    --muted-foreground: 160 10% 72%;
 
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
+    --accent: 170 16% 16%;
+    --accent-foreground: 0 0% 98%;
 
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 2 62% 40%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 224.3 76.3% 48%;
+    --border: 160 16% 22%;
+    --input: 160 16% 22%;
+    --ring: var(--primary);
+
+    /* Hero (dark) */
+    --hero-bg: 158 22% 9%;
+    --hero-foreground: 0 0% 98%;
+    --hero-accent: var(--primary);
+
+    /* Neon (slightly brighter in dark for clarity) */
+    --neon: 72 100% 58%;            /* subtle lift for dark mode */
+    --neon-foreground: 0 0% 0%;
+
+    /* Sidebar (dark) */
+    --sidebar-background: 160 16% 10%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: var(--primary);
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-accent: 160 14% 13%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 160 16% 22%;
+    --sidebar-ring: var(--primary);
   }
 }
 
 @layer base {
-  * {
-    @apply border-border;
-  }
-
-  body {
-    @apply bg-background text-foreground;
-  }
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground; }
 }
