@@ -6,7 +6,7 @@ const teamMembers = [
     institution: "IDiA, Universidad de Chile",
     degree: "Doctor en Ciencias",
     role: "Post-Doc en Linköping University, Sweden",
-    image: "/images/team/alice.jpg",
+    image: "/img/team/sebastian.jpg",
     url: "https://sferrada.com/"
   },
   {
@@ -14,7 +14,7 @@ const teamMembers = [
     institution: "DII, Universidad de Chile",
     degree: "Doctor en Investigación de Operaciones",
     role: "Experto en Fixtures de Torneos Profesionales",
-    image: "/images/team/bob.jpg",
+    image: "/img/team/denis.jpeg",
     url: "https://www.dii.uchile.cl/~dsaure/"
   },
   {
@@ -22,7 +22,7 @@ const teamMembers = [
     institution: "DCC, Universidad de Chile",
     degree: "Doctor en Ciencias",
     role: "Entrenador de Fúbol Femenino",
-    image: "/images/team/clara.jpg",
+    image: "/img/team/javier.jpg",
     url: "https://madestro.github.io/"
   },
   {
@@ -30,7 +30,7 @@ const teamMembers = [
     institution: "DCC, Universidad de Chile",
     degree: "Estudiante Magíster en Ciencias",
     role: "Ingeniero en Computación",
-    image: "/images/team/david.jpg",
+    image: "/img/team/cristian.jpg",
     url: "https://www.linkedin.com/in/cristian-lillo-31ba091b8/"
   },
   {
@@ -38,7 +38,7 @@ const teamMembers = [
     institution: "DCC, Universidad de Chile",
     degree: "Asistente de Investigación",
     role: "Seleccionada Universitaria Basketball",
-    image: "/images/team/eva.jpg",
+    image: "/img/team/louise.jpeg",
     url: "https://www.linkedin.com/in/louise-schmidt-aguayo-19446b20a/"
   },
   {

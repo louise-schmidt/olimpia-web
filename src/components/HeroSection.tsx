@@ -11,10 +11,28 @@ const HeroSection = () => {
       <div className="absolute top-20 left-10 w-72 h-72 bg-primary/10 rounded-full blur-3xl"></div>
       <div className="absolute bottom-20 right-10 w-96 h-96 bg-primary-glow/10 rounded-full blur-3xl"></div>
 
-      <div className="container mx-auto px-4 py-32 relative z-10">
+      {/* Logos banner pinned near the top */}
+      <div className="absolute top-12 md:top-20 left-1/2 -translate-x-1/2 z-20">
+        <div className="flex items-center justify-center gap-6 md:gap-10">
+          <img
+            src="/img/logos/fcfm.png"
+            alt="Logo 1"
+            className="h-16 md:h-20 lg:h-24 w-auto object-contain"
+          />
+          <img
+            src="/img/logos/isci.png"
+            alt="Logo 2"
+            className="h-12 md:h-16 lg:h-20 w-auto object-contain"
+          />
+        </div>
+      </div>
+
+      <div className="container mx-auto px-2 py-32 relative z-10">
         <div className="text-center max-w-5xl mx-auto">
 
-          <div className="mb-8 animate-fade-in space-y-2">
+          {/* (Removed the old in-flow Logos Row) */}
+
+          <div className="mb-8 mt-12 animate-fade-in space-y-2">
             <h1 className="text-5xl md:text-7xl font-bold mb-3 animate-fade-in
                drop-shadow-[0_0_12px_hsl(var(--neon)/0.35)]">
               OlimpIA
@@ -31,7 +49,6 @@ const HeroSection = () => {
             Centro de investigación y desarrollo de la Universidad de Chile perteneciente al Instituto de Sistemas Complejos de Ingeniería
           </p>
 
-          
         </div>
       </div>
     </section>

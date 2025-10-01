@@ -7,7 +7,7 @@ const ArticlesSection = () => {
   const articles = [
     {
       title: "Revisiting PlayeRank",
-      excerpt: "In this article we revise the football's performance score called PlayeRank, designed and evaluated by Pappalardo et al. in 2019. First, we analyze the weights extracted from the Linear Support Vector Machine (SVM) that solves the classification problem of ''which set of events has a higher impact on the chances of winning a match''. Here, we notice that the previously published results...",
+      excerpt: "In this article we revise the football's performance score called PlayeRank, designed and evaluated by Pappalardo et al. in 2019. First, we analyze the weights extracted from the Linear Support Vector Machine (SVM) that solves the classification problem of ''which set of events has a higher impact on the chances of winning a match''. Here, we notice that the previously published results include the Goal-Scored event during the training phase, which produces inconsistencies. We fix these inconsistencies, and show new weights capable of solving the same problem...",
       author: "Louise Schmidt, Cristian Lillo, Javier Bustos",
       date: "2024-10-26",
       image: "img/articles/playerank.png",
@@ -91,7 +91,7 @@ const ArticlesSection = () => {
                       {featuredArticle.title}
                     </Link>
                   </h3>
-                  <p className="text-muted-foreground text-lg mb-6 leading-relaxed">
+                  <p className="text-muted-foreground text-lg mb-6 leading-relaxed text-justify">
                     {featuredArticle.excerpt}
                   </p>
                   <div className="flex flex-wrap gap-2 mb-6">
@@ -140,10 +140,9 @@ const ArticlesSection = () => {
                   </Link>
                 </h3>
 
-                <p className="text-muted-foreground text-sm mb-4 line-clamp-3">
+                <p className="text-muted-foreground text-sm mb-4 line-clamp-3 text-justify">
                   {article.excerpt}
                 </p>
-
                 <div className="flex flex-wrap gap-1 mb-4">
                   {article.tags.slice(0, 2).map((tag, tagIndex) => (
                     <span 

@@ -34,38 +34,60 @@ const ContactSection = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div>
                     <label className="block text-sm font-medium text-foreground mb-2">Nombre *</label>
-                    <Input placeholder="Juan" className="border-border" required />
+                    <Input
+                      placeholder="Juan"
+                      required
+                      className="border-border focus:border-[hsl(var(--neon))] focus:ring-2 focus:ring-[hsl(var(--neon))] focus-visible:ring-[hsl(var(--neon))] focus:outline-none"
+                    />
                   </div>
                   <div>
                     <label className="block text-sm font-medium text-foreground mb-2">Apellido *</label>
-                    <Input placeholder="Herrera" className="border-border" required />
+                    <Input 
+                      placeholder="Herrera" 
+                      required
+                      className="border-border focus:border-[hsl(var(--neon))] focus:ring-2 focus:ring-[hsl(var(--neon))] focus-visible:ring-[hsl(var(--neon))] focus:outline-none" 
+                    />
                   </div>
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div>
                     <label className="block text-sm font-medium text-foreground mb-2">Correo electrónico *</label>
-                    <Input type="email" placeholder="correo@ejemplo.cl" className="border-border" required />
+                    <Input 
+                    type="email" 
+                    placeholder="correo@ejemplo.cl" 
+                    required 
+                    className="border-border focus:border-[hsl(var(--neon))] focus:ring-2 focus:ring-[hsl(var(--neon))] focus-visible:ring-[hsl(var(--neon))] focus:outline-none"
+                    />
                   </div>
                   <div>
                     <label className="block text-sm font-medium text-foreground mb-2">Número de contacto</label>
-                    <Input type="tel" placeholder="+56 9 1234 5678" className="border-border" />
+                    <Input 
+                    type="tel" 
+                    placeholder="+56 9 1234 5678" 
+                    required
+                    className="border-border focus:border-[hsl(var(--neon))] focus:ring-2 focus:ring-[hsl(var(--neon))] focus-visible:ring-[hsl(var(--neon))] focus:outline-none"
+                    />
                   </div>
                 </div>
 
                 <div>
                   <label className="block text-sm font-medium text-foreground mb-2">Empresa</label>
-                  <Input placeholder="Nombre de la empresa" className="border-border" />
+                  <Input 
+                  placeholder="Nombre de la empresa" 
+                  required
+                  className="border-border focus:border-[hsl(var(--neon))] focus:ring-2 focus:ring-[hsl(var(--neon))] focus-visible:ring-[hsl(var(--neon))] focus:outline-none" 
+                  />
                 </div>
 
                 <div>
                   <label className="block text-sm font-medium text-foreground mb-2">Mensaje *</label>
-                  <Textarea
-                    placeholder="Cuéntanos que tienes en mente"
-                    rows={6}
-                    className="border-border resize-none"
-                    required
-                  />
+                    <Textarea
+                      placeholder="Cuéntanos que tienes en mente"
+                      rows={6}
+                      required
+                      className="border-border resize-none focus:border-[hsl(var(--neon))] focus:ring-2 focus:ring-[hsl(var(--neon))] focus-visible:ring-[hsl(var(--neon))] focus:outline-none"
+                    />
                 </div>
 
                 <Button type="submit" size="lg" className="w-full md:w-auto">
