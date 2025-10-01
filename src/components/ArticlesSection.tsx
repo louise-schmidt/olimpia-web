@@ -10,7 +10,7 @@ const ArticlesSection = () => {
       excerpt: "In this article we revise the football's performance score called PlayeRank, designed and evaluated by Pappalardo et al. in 2019. First, we analyze the weights extracted from the Linear Support Vector Machine (SVM) that solves the classification problem of ''which set of events has a higher impact on the chances of winning a match''. Here, we notice that the previously published results...",
       author: "Louise Schmidt, Cristian Lillo, Javier Bustos",
       date: "2024-10-26",
-      image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&h=400&fit=crop&crop=center",
+      image: "img/articles/playerank.png",
       featured: true,
       tags: ["Football Analysis", "Rankings", "Data Science"],
       url: "https://arxiv.org/abs/2410.20038"
@@ -47,15 +47,16 @@ const ArticlesSection = () => {
     }
   ];
 
-  const formatDate = (dateString: string) => {
-    const options: Intl.DateTimeFormatOptions = {
-      day:   "2-digit",
-      month: "long",
-      year:  "numeric",
-    };
-    // 'es-ES' gives you "12 de enero de 2024"
-    return new Date(dateString).toLocaleDateString("es-ES", options);
-  };
+  const formatDate = (iso: string) => {
+  const [y, m, d] = iso.split("-").map(Number);
+  const date = new Date(y, m - 1, d); // local date, not UTC
+  return date.toLocaleDateString("es-ES", {
+    day: "2-digit",
+    month: "long",
+    year: "numeric",
+  });
+};
+
 
   const featuredArticle = articles.find(article => article.featured);
   const regularArticles = articles.filter(article => !article.featured);

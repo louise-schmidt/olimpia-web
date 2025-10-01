@@ -46,7 +46,7 @@ const teamMembers = [
     institution: "DCC, Universidad de Chile",
     degree: "Estudiante Ingeniería en Computación",
     role: "Analista Voleibol Universitario",
-    image: "/images/team/frank.jpg",
+    image: "/img/team/jose.jpg",
     url: "https://www.linkedin.com/in/jose-vera-n/"
   },
 ];
@@ -57,7 +57,7 @@ const alumniMembers = [
     institution: "DCC, Universidad de Chile",
     degree: "Ingeniera en Computación",
     role: "Seleccionada Universitaria Handball",
-    image: "/images/team/cristian.jpg",
+    image: "/img/team/paula.jpg",
     url: "https://www.linkedin.com/in/paula-ovalle-65527920b/",
   }
 ];

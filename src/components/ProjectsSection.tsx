@@ -9,9 +9,9 @@ const ProjectsSection = () => {
       date: "2023-09-05",
       category: "Hockey sobre hielo",
       description: "Análisis de rendimiento y toma de decisiones en hockey sobre hielo con métricas avanzadas.",
-      image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600&h=400&fit=crop&crop=center",
+      image: "img/projects/icehockey.jpg",
       technologies: ["Python", "Pandas", "xG Models", "Plotly"],
-      link: "https://olimpia.dcc.uchile.cl/assets/slides/IceHockey.ppt"
+      link: "slides/IceHockey.ppt"
     },
     {
       title: "Sports Analytics aplicado al Voleibol",
@@ -19,9 +19,9 @@ const ProjectsSection = () => {
       date: "2023-12-10",
       category: "Voleibol",
       description: "Anotación por zonas. Scores x fundamento. Herramientas",
-      image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?w=600&h=400&fit=crop&crop=center",
+      image: "img/projects/voley.png",
       technologies: ["React Native", "Firebase", "Redux", "JWT"],
-      link: "https://olimpia.dcc.uchile.cl/assets/slides/Voley.pdf"
+      link: "slides/Voley.pdf"
     },
     {
       title: "Sports Analytics aplicado al Fútbol",
@@ -29,9 +29,9 @@ const ProjectsSection = () => {
       date: "2023-07-11",
       category: "Fútbol",
       description: "Plus-Minus Score. Markov chains. PlayeRank",
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop&crop=center",
+      image: "img/projects/football.png",
       technologies: ["Vue.js", "D3.js", "Python", "AWS"],
-      link: "https://olimpia.dcc.uchile.cl/assets/slides/CharlaFutDatos.pdf"
+      link: "slides/CharlaFutDatos.pdf"
     },
     {
       title: "Charla FemPower 2024",
@@ -39,31 +39,32 @@ const ProjectsSection = () => {
       date: "2024-06-12",
       category: "Fútbol femenino",
       description: "Cómo evaluar la toma de decisiones en las futbolistas jóvenes: - Si no se tienen datos de tracking. -Si sólo se tienen datos de eventos.",
-      image: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=600&h=400&fit=crop&crop=center",
+      image: "img/projects/football.png",
       technologies: ["Angular", "MQTT", "MongoDB", "Docker"],
-      link: "https://olimpia.dcc.uchile.cl/assets/slides/fempower2024.pdf"
+      link: "slides/fempower2024.pdf"
     },
     {
-      title: "AI Content Platform",
+      title: "Sistema de Apoyo a la Toma de Decisiones",
       author: "Paula Ovalle",
       date: "2025-05-05",
       category: "Fútbol",
       description: "Cómo apoyar la toma de decisiones de los entrenadores: - Si no se tienen datos de tracking. - Si se tienen datos de eventos y partidos. - Visualizaciones de apoyo en toma de decisiones",
-      image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&h=400&fit=crop&crop=center",
+      image: "img/projects/tacticas.png",
       technologies: ["Next.js", "OpenAI", "Prisma", "Vercel"],
-      link: "https://olimpia.dcc.uchile.cl/assets/slides/TFT-PaulaOvalle.pdf"
+      link: "slides/TFT-PaulaOvalle.pdf"
     }
   ];
 
   // Format date as DD-MM-YYYY
-  const formatDate = (dateString: string) => {
-    const options: Intl.DateTimeFormatOptions = {
-      day: "2-digit",
-      month: "2-digit",
-      year: "numeric",
-    };
-    return new Date(dateString).toLocaleDateString("es-CL", options);
-  };
+  const formatDate = (iso: string) => {
+  const [y, m, d] = iso.split("-").map(Number);
+  const date = new Date(y, m - 1, d); // local date, not UTC
+  return date.toLocaleDateString("es-ES", {
+    day: "2-digit",
+    month: "long",
+    year: "numeric",
+  });
+};
 
   return (
     <section id="projects" className="py-20 bg-muted/30">
