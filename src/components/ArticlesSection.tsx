@@ -16,14 +16,14 @@ const ArticlesSection = () => {
       url: "https://arxiv.org/abs/2410.20038"
     },
     {
-      title: "No se si hay más",
-      excerpt: "A comprehensive guide to designing and implementing microservices architecture that can scale with your business needs while avoiding common mistakes.",
-      author: "No Se Quién",
-      date: "08-01-2025",
-      image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&h=400&fit=crop&crop=center",
+      title: "Challenges in Data Collection and Analysis for Soccer Performance: A Case Study for Defensive Strategies in Chile’s First Division",
+      excerpt: "Obtaining, generating, and preparing data for analysis through automated models is not only a long and tedious process, but what we choose and how we do it influences the future of our project. Selecting the right data can be challenging, as there are often many different ways to represent information, making it necessary to consider the specific problem and model requirements.",
+      author: "Louise Schmidt",
+      date: "2024-11-21",
+      image: "img/articles/defense.jpg",
       featured: false,
-      tags: ["Tag1", "Tag2", "Tag3"],
-      url: "/articles/future-of-ai-web-dev"
+      tags: ["Defensive Strategies", "Women Chile's First Division"],
+      url: "https://www.linkedin.com/pulse/challenges-data-collection-analysis-soccer-case-study-schmidt-aguayo-s91re/"
     },
     {
       title: "Otro por escribir...",
@@ -87,9 +87,14 @@ const ArticlesSection = () => {
                 
                 <CardContent className="lg:col-span-2 p-8 flex flex-col justify-center">
                   <h3 className="text-3xl font-bold text-foreground mb-4">
-                    <Link to={featuredArticle.url} className="hover:text-primary transition-colors">
+                    <a 
+                      href={featuredArticle.url} 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="hover:text-primary transition-colors"
+                    >
                       {featuredArticle.title}
-                    </Link>
+                    </a>
                   </h3>
                   <p className="text-muted-foreground text-lg mb-6 leading-relaxed text-justify">
                     {featuredArticle.excerpt}
@@ -135,11 +140,15 @@ const ArticlesSection = () => {
               
               <CardContent className="p-6">
                 <h3 className="text-lg font-bold text-foreground mb-3 line-clamp-2 leading-tight">
-                  <Link to={article.url} className="hover:text-primary transition-colors">
+                  <a 
+                    href={article.url} 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="hover:text-primary transition-colors"
+                  >
                     {article.title}
-                  </Link>
+                  </a>
                 </h3>
-
                 <p className="text-muted-foreground text-sm mb-4 line-clamp-3 text-justify">
                   {article.excerpt}
                 </p>

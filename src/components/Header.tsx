@@ -5,8 +5,8 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const menuItems = [
-    { label: "Nuestro", href: "#about" },
-    { label: "Proyectos", href: "#projects" },
+    { label: "Nuestro Equipo", href: "#about" },
+    { label: "Presentaciones", href: "#projects" },
     { label: "Noticias", href: "#news" },
     { label: "Artículos", href: "#articles" },
     { label: "Contacto", href: "#contact" },
@@ -17,7 +17,7 @@ const Header = () => {
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           {/* Left: Brand text */}
-          <div className="text-2xl font-bold text-primary">OlimpIA</div>
+          <div className="text-3xl font-bold text-primary">OlimpIA</div>
 
           {/* Center: Desktop Navigation */}
           <nav className="hidden md:flex space-x-8 absolute left-1/2 transform -translate-x-1/2">

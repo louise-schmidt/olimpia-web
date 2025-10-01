@@ -12,7 +12,7 @@ const HeroSection = () => {
       <div className="absolute bottom-20 right-10 w-96 h-96 bg-primary-glow/10 rounded-full blur-3xl"></div>
 
       {/* Logos banner pinned near the top */}
-      <div className="absolute top-12 md:top-20 left-1/2 -translate-x-1/2 z-20">
+      <div className="absolute top-20 md:top-32 left-1/2 -translate-x-1/2 z-20">
         <div className="flex items-center justify-center gap-6 md:gap-10">
           <img
             src="/img/logos/fcfm.png"
@@ -29,8 +29,6 @@ const HeroSection = () => {
 
       <div className="container mx-auto px-2 py-32 relative z-10">
         <div className="text-center max-w-5xl mx-auto">
-
-          {/* (Removed the old in-flow Logos Row) */}
 
           <div className="mb-8 mt-12 animate-fade-in space-y-2">
             <h1 className="text-5xl md:text-7xl font-bold mb-3 animate-fade-in

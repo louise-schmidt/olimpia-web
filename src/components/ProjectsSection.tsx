@@ -1,5 +1,4 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
 
 const ProjectsSection = () => {
   const projects = [
@@ -10,7 +9,7 @@ const ProjectsSection = () => {
       category: "Hockey sobre hielo",
       description: "Análisis de rendimiento y toma de decisiones en hockey sobre hielo con métricas avanzadas.",
       image: "img/projects/icehockey.jpg",
-      technologies: ["Python", "Pandas", "xG Models", "Plotly"],
+      technologies: ["Toma de decisiones", "Rendimiento"],
       link: "slides/IceHockey.ppt"
     },
     {
@@ -20,7 +19,7 @@ const ProjectsSection = () => {
       category: "Voleibol",
       description: "Anotación por zonas. Scores x fundamento. Herramientas",
       image: "img/projects/voley.png",
-      technologies: ["React Native", "Firebase", "Redux", "JWT"],
+      technologies: ["Algo", "Otra cosa", "Más"],
       link: "slides/Voley.pdf"
     },
     {
@@ -29,18 +28,18 @@ const ProjectsSection = () => {
       date: "2023-07-11",
       category: "Fútbol",
       description: "Plus-Minus Score. Markov chains. PlayeRank",
-      image: "img/projects/football.png",
-      technologies: ["Vue.js", "D3.js", "Python", "AWS"],
+      image: "img/projects/football2.jpg",
+      technologies: ["Plus-Minus Score", "PlayeRank"],
       link: "slides/CharlaFutDatos.pdf"
     },
     {
       title: "Charla FemPower 2024",
       author: "Javier Bustos",
-      date: "2024-06-12",
+      date: "2024-12-06",
       category: "Fútbol femenino",
       description: "Cómo evaluar la toma de decisiones en las futbolistas jóvenes: - Si no se tienen datos de tracking. -Si sólo se tienen datos de eventos.",
-      image: "img/projects/football.png",
-      technologies: ["Angular", "MQTT", "MongoDB", "Docker"],
+      image: "img/projects/fempower.jpeg",
+      technologies: ["Fútbol joven", "Eventos"],
       link: "slides/fempower2024.pdf"
     },
     {
@@ -50,7 +49,7 @@ const ProjectsSection = () => {
       category: "Fútbol",
       description: "Cómo apoyar la toma de decisiones de los entrenadores: - Si no se tienen datos de tracking. - Si se tienen datos de eventos y partidos. - Visualizaciones de apoyo en toma de decisiones",
       image: "img/projects/tacticas.png",
-      technologies: ["Next.js", "OpenAI", "Prisma", "Vercel"],
+      technologies: ["Toma de decisiones", "Eventos"],
       link: "slides/TFT-PaulaOvalle.pdf"
     }
   ];
@@ -71,7 +70,7 @@ const ProjectsSection = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-            Proyectos 🧩
+            Presentaciones 📊
           </h2>
         </div>
 
