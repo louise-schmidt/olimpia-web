@@ -34,16 +34,6 @@ const ArticlesSection = () => {
       featured: false,
       tags: ["Deporte ", "Ciencia", "Tecnología"],
       url: "/articles/future-of-ai-web-dev"
-    },
-    {
-      title: "Por escribir...",
-      excerpt: "Essential strategies and tools for maintaining robust security in cloud-based applications and protecting sensitive data from emerging threats.",
-      author: "Alguien Más",
-      date: "02-11-2024",
-      image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&h=400&fit=crop&crop=center",
-      featured: false,
-      tags: ["Algo", "Otro", "Data"],
-      url: "/articles/future-of-ai-web-dev"
     }
   ];
 
@@ -176,11 +166,11 @@ const ArticlesSection = () => {
           ))}
         </div>
 
-        <div className="text-center">
+        {/* <div className="text-center">
           <Button size="lg" variant="outline">
             Ver todos los artículos
           </Button>
-        </div>
+        </div> */}
       </div>
     </section>
   );

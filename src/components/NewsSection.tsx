@@ -100,11 +100,11 @@ const NewsSection = () => {
           </div>
         )}
 
-        <div className="text-center">
+        {/* <div className="text-center">
           <Button size="lg" variant="outline">
             Ver todas las noticias
           </Button>
-        </div>
+        </div> */}
       </div>
     </section>
   );

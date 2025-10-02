@@ -17,7 +17,12 @@ const Header = () => {
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           {/* Left: Brand text */}
-          <div className="text-3xl font-bold text-primary">OlimpIA</div>
+          <a 
+            href="#top" 
+            className="text-3xl font-bold text-primary hover:text-primary/80 transition-colors"
+          >
+            OlimpIA
+          </a>
 
           {/* Center: Desktop Navigation */}
           <nav className="hidden md:flex space-x-8 absolute left-1/2 transform -translate-x-1/2">

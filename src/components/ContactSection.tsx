@@ -55,7 +55,7 @@ const ContactSection = () => {
                     <label className="block text-sm font-medium text-foreground mb-2">Correo electrónico *</label>
                     <Input 
                     type="email" 
-                    placeholder="correo@ejemplo.cl" 
+                    placeholder="juan@herrera.cl" 
                     required 
                     className="border-border focus:border-[hsl(var(--neon))] focus:ring-2 focus:ring-[hsl(var(--neon))] focus-visible:ring-[hsl(var(--neon))] focus:outline-none"
                     />

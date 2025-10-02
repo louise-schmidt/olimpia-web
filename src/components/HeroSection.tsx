@@ -14,16 +14,28 @@ const HeroSection = () => {
       {/* Logos banner pinned near the top */}
       <div className="absolute top-20 md:top-32 left-1/2 -translate-x-1/2 z-20">
         <div className="flex items-center justify-center gap-6 md:gap-10">
-          <img
-            src="/img/logos/fcfm.png"
-            alt="Logo 1"
-            className="h-16 md:h-20 lg:h-24 w-auto object-contain"
-          />
-          <img
-            src="/img/logos/isci.png"
-            alt="Logo 2"
-            className="h-12 md:h-16 lg:h-20 w-auto object-contain"
-          />
+          <a
+            href="https://ingenieria.uchile.cl/" 
+            target="_blank" 
+            rel="noopener noreferrer"
+          >
+            <img
+              src="/img/logos/fcfm.png"
+              alt="Logo FCFM"
+              className="h-16 md:h-20 lg:h-24 w-auto object-contain hover:opacity-80 transition-opacity"
+            />
+          </a>
+          <a
+            href="https://isci.cl/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="/img/logos/isci.png"
+              alt="Logo ISCI"
+              className="h-12 md:h-16 lg:h-20 w-auto object-contain hover:opacity-80 transition-opacity"
+            />
+          </a>
         </div>
       </div>
 
