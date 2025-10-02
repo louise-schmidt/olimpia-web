@@ -49,6 +49,30 @@ const teamMembers = [
     image: "/img/team/jose.jpg",
     url: "https://www.linkedin.com/in/jose-vera-n/"
   },
+  {
+    name: "Catalina Muñoz",
+    institution: "DCC, Universidad de Chile",
+    degree: "Estudiante Ingeniería en Computación",
+    role: "Seleccionada Universitaria Futbolito",
+    image: "/img/team/cata.jpg",
+    url: ""
+  },
+  {
+    name: "Diego Salas",
+    institution: "DCC, Universidad de Chile",
+    degree: "Estudiante Ingeniería en Computación",
+    role: "Miembro Fundador Equipo CD Anakena",
+    image: "/img/team/salas.jpg",
+    url: ""
+  },
+  {
+    name: "Martín Leiva",
+    institution: "DII, Universidad de Chile",
+    degree: "Estudiante Magíster en Gestión de Operaciones",
+    role: "Ingeniero Civil Industrial",
+    image: "/img/team/martin.jpg",
+    url: ""
+  },
 ];
 
 const alumniMembers = [
