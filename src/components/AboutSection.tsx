@@ -53,7 +53,7 @@ const teamMembers = [
     name: "Catalina Muñoz",
     institution: "DCC, Universidad de Chile",
     degree: "Estudiante Ingeniería en Computación",
-    role: "Seleccionada Universitaria Futbolito",
+    role: "Seleccionada Universitaria Futsal",
     image: "/img/team/cata.jpg",
     url: ""
   },
@@ -62,8 +62,7 @@ const teamMembers = [
     institution: "DCC, Universidad de Chile",
     degree: "Estudiante Ingeniería en Computación",
     role: "Miembro Fundador Equipo CD Anakena",
-    image: "/img/team/salas.jpg",
-    url: ""
+    image: "/img/team/salas.jpeg"
   },
   {
     name: "Martín Leiva",
@@ -71,7 +70,7 @@ const teamMembers = [
     degree: "Estudiante Magíster en Gestión de Operaciones",
     role: "Ingeniero Civil Industrial",
     image: "/img/team/martin.jpg",
-    url: ""
+    url: "https://www.linkedin.com/in/mart%C3%ADn-leiva-salgado/"
   },
 ];
 
